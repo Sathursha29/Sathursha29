@@ -1,27 +1,34 @@
 ![Sathursha Ravichandran · Cyber Security undergraduate at SLIIT](assets/banner.png)
 
-I study **Information Technology, specialising in Cyber Security, at SLIIT** in Sri Lanka. I build Linux labs to investigate suspicious logins and test how containerised services recover from failed releases.
+I'm a **Cyber Security undergraduate at SLIIT, Sri Lanka**. I build tools to investigate suspicious SSH logins and test how containerised services recover from failed releases.
 
-**Open to cybersecurity internships** in security operations, network security and DevSecOps. [Connect on LinkedIn ↗](https://www.linkedin.com/in/sathursha-ravichandran-154142276/)
+**Open to internships** in security operations, network security and DevSecOps. [Connect on LinkedIn](https://www.linkedin.com/in/sathursha-ravichandran-154142276/)
 
 ## Selected projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Sathursha29/SecureFlow">SecureFlow ↗</a></h3>
-<p><strong>Container security and release testing</strong></p>
-<a href="https://github.com/Sathursha29/SecureFlow/blob/main/docs/validation/README.md"><img src="assets/secureflow.webp" alt="Grafana shows HTTP 200 after recovery and a five-minute probe success rate of 70%"></a>
-<p>A faulty release passed its health check but served the wrong version. I built a smoke test that caught the mismatch and triggered rollback to the original container.</p>
-<p>After patching the image, I verified that Trivy’s HIGH findings fell from <strong>9 to 0</strong> across three CVEs.</p>
-<a href="https://github.com/Sathursha29/SecureFlow/blob/main/docs/validation/README.md">View the outage drill</a>
+<h3><a href="https://github.com/Sathursha29/SecureFlow">SecureFlow</a></h3>
+<p>Container security and rollback</p>
+<a href="https://github.com/Sathursha29/SecureFlow"><img width="100%" src="assets/secureflow.webp" alt="Grafana snapshot with HTTP 200, four scrape targets and 100% probe success over five minutes"></a>
+<p>A faulty release passed its health check but served the wrong version. My smoke test caught the mismatch and triggered rollback to the original container.</p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Sathursha29/SentinelLab-Lite">SentinelLab-Lite ↗</a></h3>
-<p><strong>SSH detection and incident review</strong></p>
-<a href="https://github.com/Sathursha29/SentinelLab-Lite"><img src="assets/sentinel.webp" alt="SentinelLab dashboard with authentication events, active SSH alerts and TCP activity"></a>
-<p>I built a Python tool that flags <strong>five failed SSH logins in five minutes</strong> from one source to one host. Analysts can check for later successful logins and export a redacted PDF report.</p>
-<a href="https://github.com/Sathursha29/SentinelLab-Lite/blob/main/docs/soc-walkthrough.md">Follow the investigation</a>
+<h3><a href="https://github.com/Sathursha29/SentinelLab-Lite">SentinelLab-Lite</a></h3>
+<p>SSH detection and incident review</p>
+<a href="https://github.com/Sathursha29/SentinelLab-Lite"><img width="100%" src="assets/sentinel.webp" alt="Linux security dashboard with authentication failures, SSH alerts and TCP activity"></a>
+<p>I built a Python tool that groups failed SSH logins by source and host. Analysts can review later successful logins and export a redacted incident report.</p>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<p><strong>9 → 0 HIGH findings</strong><br>I patched the affected packages and rescanned the image with Trivy.</p>
+<a href="https://github.com/Sathursha29/SecureFlow/blob/main/docs/validation/README.md">View the 90-second outage drill</a>
+</td>
+<td valign="top">
+<p><strong>5 failures in 5 minutes</strong><br>This rule opens a case for review when one source repeatedly fails to log in to one host.</p>
+<a href="https://github.com/Sathursha29/SentinelLab-Lite/blob/main/docs/soc-walkthrough.md">Follow an investigation</a>
 </td>
 </tr>
 </table>
