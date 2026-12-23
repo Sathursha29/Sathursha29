@@ -1,4 +1,4 @@
-![Sathursha Ravichandran · Cyber Security undergraduate at SLIIT](assets/banner.png)
+![Sathursha Ravichandran · Cyber Security undergraduate at SLIIT](profile-banner-v2.png)
 
 I'm a **Cyber Security undergraduate at SLIIT, Sri Lanka**. I build tools to investigate suspicious SSH logins and test how containerised services recover from failed releases.
 
@@ -11,13 +11,13 @@ I'm a **Cyber Security undergraduate at SLIIT, Sri Lanka**. I build tools to inv
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Sathursha29/SecureFlow">SecureFlow</a></h3>
 <p>Container security and rollback</p>
-<a href="https://github.com/Sathursha29/SecureFlow"><img width="100%" src="assets/secureflow.webp" alt="Grafana snapshot with HTTP 200, four scrape targets and 100% probe success over five minutes"></a>
+<a href="https://github.com/Sathursha29/SecureFlow"><img width="100%" src="profile-secureflow-v2.webp" alt="Grafana snapshot with HTTP 200, four scrape targets and 100% probe success over five minutes"></a>
 <p>A faulty release passed its health check but served the wrong version. My smoke test caught the mismatch and triggered rollback to the original container.</p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Sathursha29/SentinelLab-Lite">SentinelLab-Lite</a></h3>
 <p>SSH detection and incident review</p>
-<a href="https://github.com/Sathursha29/SentinelLab-Lite"><img width="100%" src="assets/sentinel.webp" alt="Linux security dashboard with authentication failures, SSH alerts and TCP activity"></a>
+<a href="https://github.com/Sathursha29/SentinelLab-Lite"><img width="100%" src="profile-sentinel-v2.webp" alt="Linux security dashboard with authentication failures, SSH alerts and TCP activity"></a>
 <p>I built a Python tool that groups failed SSH logins by source and host. Analysts can review later successful logins and export a redacted incident report.</p>
 </td>
 </tr>
@@ -42,7 +42,7 @@ I'm a **Cyber Security undergraduate at SLIIT, Sri Lanka**. I build tools to inv
 
 ## Tools I use
 
-![Python, Bash, Linux, Docker, GitHub Actions and Wireshark](assets/tools.png)
+![Python, Bash, Linux, Docker, GitHub Actions and Wireshark](profile-tools-v2.png)
 
 **Delivery and monitoring** · Trivy, Gitleaks, Prometheus, Grafana, Alertmanager  
 **Detection and analysis** · SQLite, FastAPI, Nmap, Burp Suite, Apktool, GDB
