@@ -1,6 +1,6 @@
 ![Sathursha Ravichandran · Cyber Security undergraduate at SLIIT](profile-banner-v2.png)
 
-I'm a **Cyber Security undergraduate at SLIIT, Sri Lanka**. I build tools to investigate suspicious SSH logins and test how containerised services recover from failed releases.
+I'm a **Cyber Security undergraduate at SLIIT, Sri Lanka**. My projects explore how to investigate suspicious SSH logins, recover from failed releases and check Windows devices before remote access.
 
 **Open to internships** in security operations, network security and DevSecOps. [Connect on LinkedIn](https://www.linkedin.com/in/sathursha-ravichandran-154142276/)
 
@@ -11,7 +11,7 @@ I'm a **Cyber Security undergraduate at SLIIT, Sri Lanka**. I build tools to inv
 <td width="50%" valign="top">
 <h3><a href="https://github.com/Sathursha29/SecureFlow">SecureFlow</a></h3>
 <p>Container security and rollback</p>
-<a href="https://github.com/Sathursha29/SecureFlow"><img width="100%" src="profile-secureflow-v2.webp" alt="Grafana snapshot with HTTP 200, four scrape targets and 100% probe success over five minutes"></a>
+<a href="https://github.com/Sathursha29/SecureFlow"><img width="100%" src="profile-secureflow-v2.webp" alt="Grafana snapshot with HTTP 200, four scrape targets and a five-minute probe success rate"></a>
 <p>A faulty release passed its health check but served the wrong version. My smoke test caught the mismatch and triggered rollback to the original container.</p>
 </td>
 <td width="50%" valign="top">
@@ -31,6 +31,19 @@ I'm a **Cyber Security undergraduate at SLIIT, Sri Lanka**. I build tools to inv
 <a href="https://github.com/Sathursha29/SentinelLab-Lite/blob/main/docs/soc-walkthrough.md">Follow an investigation</a>
 </td>
 </tr>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/Sathursha29/Smart-BYOD">Smart BYOD</a></h3>
+<p>Windows device compliance and access control</p>
+<a href="https://github.com/Sathursha29/Smart-BYOD"><img width="100%" src="profile-byod.png" alt="Demo Windows PC passes antivirus, firewall and update checks but fails disk encryption"></a>
+</td>
+<td valign="top">
+<h3>When approval is not enough</h3>
+<p>I led this SLIIT project and integrated role and device ownership checks into the backend.</p>
+<p>In the demo, an administrator approves a PC, but its disk encryption check fails. The portal records a denial. Remote desktop eligibility requires <strong>four passing checks within 15 minutes</strong>.</p>
+<a href="https://github.com/Sathursha29/Smart-BYOD/blob/main/backend/policy.js">Read the eligibility rules</a>
+</td>
+</tr>
 </table>
 
 ## Academic labs
@@ -45,4 +58,5 @@ I'm a **Cyber Security undergraduate at SLIIT, Sri Lanka**. I build tools to inv
 ![Python, Bash, Linux, Docker, GitHub Actions and Wireshark](profile-tools-v2.png)
 
 **Delivery and monitoring** · Trivy, Gitleaks, Prometheus, Grafana, Alertmanager  
-**Detection and analysis** · SQLite, FastAPI, Nmap, Burp Suite, Apktool, GDB
+**Detection and analysis** · SQLite, FastAPI, Nmap, Burp Suite, Apktool, GDB  
+**Endpoint security** · Windows PowerShell, Microsoft Defender, BitLocker, Node.js, PostgreSQL
